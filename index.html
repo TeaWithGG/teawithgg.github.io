@@ -813,6 +813,109 @@ footer { padding:80px 60px 40px; border-top:1px solid rgba(200,151,58,0.12); bac
 @media (max-width:900px) { .timeline-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .experience-card { grid-template-columns:1fr; gap:24px; } }
 @media (max-width:600px) { #experience { padding:75px 24px; } .experience-card { padding:38px 0; } .experience-gallery { gap:6px; } .experience-gallery img { height:150px; } .timeline-grid { grid-template-columns:1fr; padding:0 24px 60px; } .tl-content, .tl-chapter:nth-child(even) .tl-content { padding:30px 24px; } .work-heading { padding:65px 24px 35px; } }
 
+
+/* Cinematic editorial palette — ink, warm ivory and antique brass. */
+:root {
+    --bg:#101419; --bg2:#181d22; --bg3:#21272c;
+    --amethyst:#313b42; --amethyst-d:#1b242b; --amethyst-l:#56646c;
+    --wine:#584147; --wine-l:#916b69; --wine-d:#302a2c;
+    --gold:#d3b885; --gold-l:#ebd9b0; --gold-d:#aa8e5f;
+    --silver:#bfc5c3; --silver-l:#e1e2db;
+    --blush:#c9a79b; --blush-l:#e2cac0;
+    --parchment:#f6f0e4; --text:#e1dcd2; --text-dim:#b6b3aa;
+    --forest:#3b4b45; --forest-l:#82968a; --forest-d:#27342f;
+}
+nav.scrolled { background:rgba(16,20,25,.96); border-bottom-color:rgba(211,184,133,.18); }
+.mobile-menu { background:rgba(16,20,25,.98); }
+.hero-gradient-bg { background:#101419; }
+.hero-bg-slide.active { opacity:.42; }
+.hero-gallery-bg::after { content:''; position:absolute; inset:0; background:linear-gradient(90deg,rgba(12,16,20,.97) 0%,rgba(12,16,20,.85) 40%,rgba(12,16,20,.3) 100%),linear-gradient(0deg,rgba(12,16,20,.7),transparent 45%); }
+.hero-inner { max-width:960px; padding-left:7%; }
+.hero-name { font-weight:400; letter-spacing:-2px; }
+.hero-name .n1, .hero-name .n2 { background:none; -webkit-text-fill-color:var(--parchment); color:var(--parchment); animation:none; }
+.hero-name .n2 { color:var(--gold); -webkit-text-fill-color:var(--gold); font-style:italic; }
+.hero-sub { color:var(--text); }
+.role-pill { border-color:rgba(211,184,133,.35); background:rgba(16,20,25,.4); color:var(--gold-l); }
+.btn-silk { background:var(--gold); color:#101419; }
+.btn-wine { color:var(--parchment); border-color:rgba(246,240,228,.55); background:rgba(16,20,25,.3); }
+.btn-wine:hover { background:rgba(246,240,228,.1); border-color:var(--parchment); }
+#about { background:var(--bg); }
+#about::before { background:radial-gradient(circle,rgba(100,116,120,.1),transparent 70%); }
+.about-sticky-wrap { max-width:1440px; margin:auto; gap:clamp(48px,7vw,120px); }
+#experience { background:#1a2024; padding-top:120px; padding-bottom:120px; }
+.experience-heading { max-width:800px; margin-bottom:66px; }
+.experience-heading .sec-title { font-size:clamp(48px,6vw,82px); }
+.experience-card { padding:65px 0; border-top-color:rgba(211,184,133,.28); }
+.experience-card:last-child { border-bottom:1px solid rgba(211,184,133,.28); }
+.experience-copy h3 { font-size:clamp(42px,4.5vw,64px); }
+.experience-copy p { opacity:1; }
+.experience-gallery:not(.extra-gallery) { grid-template-columns:1.4fr 1fr; grid-template-rows:repeat(2,150px); }
+.experience-gallery:not(.extra-gallery) img { height:100%; min-height:0; }
+.experience-gallery:not(.extra-gallery) img:first-child { grid-row:span 2; }
+.experience-gallery img { filter:saturate(.8); }
+.more-photos summary { color:var(--gold-l); }
+#philosophy { background:linear-gradient(125deg,#252d30,#151b1f); }
+.tl-chapter:nth-child(odd), .tl-chapter:nth-child(even) { background:#1b2226; }
+.tl-chapter-banner { height:1px; background:rgba(211,184,133,.32); }
+#awards-sec, #contact { background:linear-gradient(145deg,#20292d,#101419); }
+.form-input,.form-select,.form-textarea { background:rgba(246,240,228,.04); border-color:rgba(211,184,133,.35); }
+.form-input:focus,.form-select:focus,.form-textarea:focus { background:rgba(246,240,228,.07); }
+@media (max-width:900px) { .hero-inner { padding-left:24px; } #experience { padding-top:80px; padding-bottom:80px; } }
+@media (max-width:600px) {
+    .hero-gallery-bg::after { background:linear-gradient(90deg,rgba(12,16,20,.95),rgba(12,16,20,.65)),linear-gradient(0deg,rgba(12,16,20,.75),transparent); }
+    .experience-gallery:not(.extra-gallery) { grid-template-rows:repeat(2,110px); }
+    .experience-gallery.extra-gallery img { height:140px; }
+}
+
+
+/* Black and gold with restrained royal-purple shimmer. */
+:root { --bg:#0b0b0b; --bg2:#121212; --bg3:#1c1b19; }
+#about { background:var(--bg); }
+#experience { background:#111110; }
+.experience-gallery img { filter:saturate(.9); }
+.experience-heading .sec-title em {
+    color:var(--gold);
+    background:linear-gradient(110deg,#c7a467 0%,#e7d5a7 34%,#c8a7ed 47%,#f0e1ff 52%,#e7d5a7 64%,#c7a467 100%);
+    background-size:250% 100%;
+    background-clip:text;
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    animation:gold-shimmer 9s ease-in-out infinite;
+}
+.experience-heading::after {
+    content:''; display:block; width:100%; max-width:170px; height:1px; margin-top:30px;
+    background:linear-gradient(90deg,transparent,#d3b885,#b991e5,#f0e1ff,#d3b885,transparent);
+    background-size:200% 100%; animation:gold-shimmer 9s ease-in-out infinite;
+}
+@keyframes gold-shimmer { 0%, 30% { background-position:100% 0; } 70%, 100% { background-position:0 0; } }
+@media (prefers-reduced-motion:reduce) {
+    .experience-heading .sec-title em { animation:none; background:none; -webkit-text-fill-color:var(--gold); }
+    .experience-heading::after { animation:none; background:var(--gold); }
+}
+
+
+/* Soft stage lighting and motion, keeping the page calm and readable. */
+.hero-gradient-bg { background:radial-gradient(ellipse at 78% 32%,rgba(96,48,128,.42),transparent 54%),#0b0b0b; }
+.hero-gallery-bg::after { background:radial-gradient(ellipse at 88% 28%,rgba(111,57,155,.20),transparent 45%),linear-gradient(90deg,rgba(11,11,11,.97) 0%,rgba(11,11,11,.86) 42%,rgba(11,11,11,.34) 100%),linear-gradient(0deg,rgba(11,11,11,.75),transparent 45%); }
+#experience { background:radial-gradient(ellipse at 100% 15%,rgba(91,44,123,.18),transparent 42%),#111110; }
+.hero-name .n2 {
+    background:linear-gradient(110deg,#b99559 0%,#e8d4a1 40%,#f5e6ff 50%,#e8d4a1 60%,#b99559 100%);
+    background-size:250% 100%; background-clip:text; -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent; animation:gold-shimmer 11s ease-in-out infinite;
+}
+.experience-gallery img { transition:filter .6s ease,transform .6s ease; transform-origin:center; }
+@media (hover:hover) and (pointer:fine) {
+    .experience-gallery img:hover { filter:saturate(1.05) brightness(1.1); transform:scale(1.025); position:relative; z-index:1; }
+}
+@media (max-width:600px) {
+    .hero-gallery-bg::after { background:radial-gradient(ellipse at 90% 20%,rgba(111,57,155,.22),transparent 48%),linear-gradient(90deg,rgba(11,11,11,.95),rgba(11,11,11,.67)),linear-gradient(0deg,rgba(11,11,11,.75),transparent); }
+}
+@media (prefers-reduced-motion:reduce) {
+    .hero-name .n2 { animation:none; background:none; -webkit-text-fill-color:var(--gold); }
+    .experience-gallery img { transition:none; }
+    .experience-gallery img:hover { transform:none; }
+}
+
 </style>
 <noscript><style>.exp-body { max-height:none; overflow:visible; } .mobile-menu { position:static; opacity:1; pointer-events:auto; }</style></noscript>
 </head>
@@ -832,8 +935,8 @@ footer { padding:80px 60px 40px; border-top:1px solid rgba(200,151,58,0.12); bac
 <!-- MOBILE MENU -->
 <div class="mobile-menu" id="mobileMenu">
     <a href="#about" onclick="closeMenu()">About</a>
-    <a href="#timeline" onclick="closeMenu()">Journey</a>
     <a href="#experience" onclick="closeMenu()">Internships</a>
+    <a href="#timeline" onclick="closeMenu()">Journey</a>
     <a href="#portfolio" onclick="closeMenu()">Work</a>
     <a href="#awards-sec" onclick="closeMenu()">Awards</a>
     <a href="#testimonials" onclick="closeMenu()">Testimonials</a>
@@ -946,6 +1049,49 @@ footer { padding:80px 60px 40px; border-top:1px solid rgba(200,151,58,0.12); bac
     </div>
 </div>
 
+<!-- ABOUT -->
+<section id="about">
+    <div class="about-sticky-wrap">
+        <div class="about-sticky-left reveal">
+            <div class="about-img-wrap">
+                <img src="Screenshot_20250316_180712_Photos.jpg" alt="Gungun Arora" class="about-img">
+                <div class="about-img-fade"></div>
+                <div class="corner tl"></div><div class="corner tr"></div>
+                <div class="corner bl"></div><div class="corner br"></div>
+                <div class="about-border"></div>
+            </div>
+            <div class="about-caption">
+                <span class="about-caption-txt">Gungun Arora · Amritsar</span>
+                <div class="about-caption-line"></div>
+            </div>
+        </div>
+        <div class="about-right-col">
+            <div class="eyebrow reveal">About</div>
+            <h2 class="sec-title reveal">There is a kind of person<br>who walks into a room<br>and immediately <em>reads it.</em></h2>
+            <p class="para reveal">I am a journalist and visual storyteller drawn to the details that reveal a bigger story. Growing up between London and Amritsar gave me two perspectives: one shaped by distance, the other by belonging.</p>
+            <p class="para reveal">My work spans reporting, film, photography and public speaking. From a newsroom to a film set, I bring curiosity, empathy and a commitment to getting the story right.</p>
+            <div class="about-stats reveal">
+                <div class="stat-box"><div class="stat-n" data-target="200+">0</div><div class="stat-l">Delegates Managed · Sacred Amritsar</div></div>
+                <div class="stat-box"><div class="stat-n" data-target="2">0</div><div class="stat-l">Original Works Directed, Produced & Edited Solo</div></div>
+                <div class="stat-box"><div class="stat-n" data-target="10">0</div><div class="stat-l">Awards Across Debate, Media & Performance</div></div>
+                <div class="stat-box"><div class="stat-n" data-target="4">0</div><div class="stat-l">Major Events Hosted as Lead Anchor</div></div>
+            </div>
+            <div class="skills-wrap reveal reveal-d1">
+                <div class="skills-title">Core Skills</div>
+                <div class="skills-grid">
+                    <span class="skill-tag">News Reporting</span><span class="skill-tag">Cinematography</span><span class="skill-tag">Photography</span><span class="skill-tag">Color Grading</span><span class="skill-tag">Video Editing</span><span class="skill-tag">Public Speaking</span><span class="skill-tag">Scriptwriting</span><span class="skill-tag">Radio Drama</span><span class="skill-tag">Event Management</span><span class="skill-tag">Delegate Management</span><span class="skill-tag">Stage Hosting</span><span class="skill-tag">Debate</span><span class="skill-tag">Content Creation</span><span class="skill-tag">Social Media Strategy</span><span class="skill-tag">AI Fluency</span><span class="skill-tag">Editorial Writing</span><span class="skill-tag">Research & Fact-Checking</span><span class="skill-tag">Audience Engagement</span>
+                </div>
+            </div>
+            <div class="inspo-grid reveal reveal-d2">
+                <div class="inspo-card"><div class="inspo-role">Filmmaker I Study</div><div class="inspo-name">Sanjay Leela Bhansali</div><p class="inspo-desc">For the tenacious, scrupulous attention to detail — a set perfect to the nth degree.</p></div>
+                <div class="inspo-card"><div class="inspo-role">Filmmaker I Study</div><div class="inspo-name">Aditya Dhar</div><p class="inspo-desc">For the attention to details the audience might never consciously notice — but always feel.</p></div>
+                <div class="inspo-card"><div class="inspo-role">Journalist I Follow</div><div class="inspo-name">Palki Sharma Upadhyay</div><p class="inspo-desc">Vantage on First Post. For the precision, clarity, and unwavering confidence of her voice.</p></div>
+                <div class="inspo-card"><div class="inspo-role">Writer I Follow</div><div class="inspo-name">Zsolt Hermann</div><p class="inspo-desc">His blog on Medium — for the depth of thought and the clarity of philosophical expression.</p></div>
+            </div>
+        </div>
+    </div>
+</section>
+
 <!-- RECENT EXPERIENCE -->
 <section id="experience" aria-labelledby="experience-heading">
     <div class="experience-inner">
@@ -995,49 +1141,6 @@ footer { padding:80px 60px 40px; border-top:1px solid rgba(200,151,58,0.12); bac
                 </div></details>
             </div>
         </article>
-    </div>
-</section>
-
-<!-- ABOUT -->
-<section id="about">
-    <div class="about-sticky-wrap">
-        <div class="about-sticky-left reveal">
-            <div class="about-img-wrap">
-                <img src="Screenshot_20250316_180712_Photos.jpg" alt="Gungun Arora" class="about-img">
-                <div class="about-img-fade"></div>
-                <div class="corner tl"></div><div class="corner tr"></div>
-                <div class="corner bl"></div><div class="corner br"></div>
-                <div class="about-border"></div>
-            </div>
-            <div class="about-caption">
-                <span class="about-caption-txt">Gungun Arora · Amritsar</span>
-                <div class="about-caption-line"></div>
-            </div>
-        </div>
-        <div class="about-right-col">
-            <div class="eyebrow reveal">About</div>
-            <h2 class="sec-title reveal">There is a kind of person<br>who walks into a room<br>and immediately <em>reads it.</em></h2>
-            <p class="para reveal">I am a journalist and visual storyteller drawn to the details that reveal a bigger story. Growing up between London and Amritsar gave me two perspectives: one shaped by distance, the other by belonging.</p>
-            <p class="para reveal">My work spans reporting, film, photography and public speaking. From a newsroom to a film set, I bring curiosity, empathy and a commitment to getting the story right.</p>
-            <div class="about-stats reveal">
-                <div class="stat-box"><div class="stat-n" data-target="200+">0</div><div class="stat-l">Delegates Managed · Sacred Amritsar</div></div>
-                <div class="stat-box"><div class="stat-n" data-target="2">0</div><div class="stat-l">Original Works Directed, Produced & Edited Solo</div></div>
-                <div class="stat-box"><div class="stat-n" data-target="10">0</div><div class="stat-l">Awards Across Debate, Media & Performance</div></div>
-                <div class="stat-box"><div class="stat-n" data-target="4">0</div><div class="stat-l">Major Events Hosted as Lead Anchor</div></div>
-            </div>
-            <div class="skills-wrap reveal reveal-d1">
-                <div class="skills-title">Core Skills</div>
-                <div class="skills-grid">
-                    <span class="skill-tag">News Reporting</span><span class="skill-tag">Cinematography</span><span class="skill-tag">Photography</span><span class="skill-tag">Color Grading</span><span class="skill-tag">Video Editing</span><span class="skill-tag">Public Speaking</span><span class="skill-tag">Scriptwriting</span><span class="skill-tag">Radio Drama</span><span class="skill-tag">Event Management</span><span class="skill-tag">Delegate Management</span><span class="skill-tag">Stage Hosting</span><span class="skill-tag">Debate</span><span class="skill-tag">Content Creation</span><span class="skill-tag">Social Media Strategy</span><span class="skill-tag">AI Fluency</span><span class="skill-tag">Editorial Writing</span><span class="skill-tag">Research & Fact-Checking</span><span class="skill-tag">Audience Engagement</span>
-                </div>
-            </div>
-            <div class="inspo-grid reveal reveal-d2">
-                <div class="inspo-card"><div class="inspo-role">Filmmaker I Study</div><div class="inspo-name">Sanjay Leela Bhansali</div><p class="inspo-desc">For the tenacious, scrupulous attention to detail — a set perfect to the nth degree.</p></div>
-                <div class="inspo-card"><div class="inspo-role">Filmmaker I Study</div><div class="inspo-name">Aditya Dhar</div><p class="inspo-desc">For the attention to details the audience might never consciously notice — but always feel.</p></div>
-                <div class="inspo-card"><div class="inspo-role">Journalist I Follow</div><div class="inspo-name">Palki Sharma Upadhyay</div><p class="inspo-desc">Vantage on First Post. For the precision, clarity, and unwavering confidence of her voice.</p></div>
-                <div class="inspo-card"><div class="inspo-role">Writer I Follow</div><div class="inspo-name">Zsolt Hermann</div><p class="inspo-desc">His blog on Medium — for the depth of thought and the clarity of philosophical expression.</p></div>
-            </div>
-        </div>
     </div>
 </section>
 

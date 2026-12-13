@@ -57,6 +57,11 @@ class SiteTests(unittest.TestCase):
         self.assertEqual(text.count('<details class="more-photos">'), 2)
         self.assertIn('href="#experience"', text)
 
+    def test_experience_follows_about(self):
+        text = (ROOT / 'index.html').read_text()
+        self.assertLess(text.index('<section id="about">'), text.index('<section id="experience"'))
+        self.assertLess(text.index('<section id="experience"'), text.index('<section id="philosophy">'))
+
     def test_direct_work_links_open_accordions(self):
         text = (ROOT / 'index.html').read_text()
         for anchor in ('films-sec', 'journalism-sec', 'photography-sec'):
