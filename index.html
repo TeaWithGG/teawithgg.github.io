@@ -765,7 +765,22 @@ footer { padding:80px 60px 40px; border-top:1px solid rgba(200,151,58,0.12); bac
     .ag-ui { padding:20px 24px; } .gallery-caption-box { padding:32px 24px; }
     .section-opening-quote { padding:32px 24px 0; }
 }
+
+/* Keep content available if JavaScript or an observer fails. */
+#preloader { display:none; }
+.reveal, .tl-content { opacity:1 !important; transform:none !important; filter:none !important; }
+.hamburger { background:none; border:0; padding:8px; }
+.exp-head:focus-visible, .hamburger:focus-visible { outline:2px solid #e5b856; outline-offset:4px; }
+.internship-block { margin:48px 0; }
+.internship-kicker { color:var(--gold); letter-spacing:.14em; text-transform:uppercase; font-size:12px; margin-bottom:12px; }
+.internship-title { font-family:'Cormorant Garamond',serif; font-size:clamp(30px,4vw,48px); color:var(--gold); margin:0 0 12px; }
+.internship-copy { max-width:850px; line-height:1.85; margin-bottom:24px; }
+.internship-gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:12px; }
+.internship-gallery img { display:block; width:100%; height:240px; object-fit:cover; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; scroll-behavior:auto !important; } }
+
 </style>
+<noscript><style>.exp-body { max-height:none; overflow:visible; } .mobile-menu { position:static; opacity:1; pointer-events:auto; }</style></noscript>
 </head>
 <body>
 
@@ -815,19 +830,19 @@ footer { padding:80px 60px 40px; border-top:1px solid rgba(200,151,58,0.12); bac
             <text x="2" y="32" font-family="Cormorant Garamond,serif" font-size="7" fill="#f5edd6" letter-spacing="3" opacity="0.5">Gungun Arora</text>
         </svg>
     </a>
-    <div class="hamburger" id="burger" onclick="toggleMenu()">
+    <button type="button" class="hamburger" id="burger" onclick="toggleMenu()" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
         <span></span><span></span><span></span>
-    </div>
+    </button>
 </nav>
 
 <!-- HERO -->
 <section id="hero">
     <div class="hero-gradient-bg"></div>
     <div class="hero-gallery-bg">
-        <div class="hero-bg-slide active"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/9dde7f78-97f6-418e-9407-05f8d6372286.jpg" alt="Gungun Arora photography" loading="lazy"></div>
-        <div class="hero-bg-slide"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/91940743-8572-43ef-b6d1-c423cb733801.jpg" alt="Gungun Arora photography" loading="lazy"></div>
-        <div class="hero-bg-slide"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/b0c789f9-1c9f-4e34-b8bc-e053033b923b.jpg" alt="Gungun Arora photography" loading="lazy"></div>
-        <div class="hero-bg-slide"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/20260220_135842.jpg" alt="Sacred Amritsar event" loading="lazy"></div>
+        <div class="hero-bg-slide active"><img src="9dde7f78-97f6-418e-9407-05f8d6372286.jpg" alt="Gungun Arora photography" fetchpriority="high"></div>
+        <div class="hero-bg-slide"><img src="91940743-8572-43ef-b6d1-c423cb733801.jpg" alt="Gungun Arora photography" loading="lazy"></div>
+        <div class="hero-bg-slide"><img src="b0c789f9-1c9f-4e34-b8bc-e053033b923b.jpg" alt="Gungun Arora photography" loading="lazy"></div>
+        <div class="hero-bg-slide"><img src="20260220_135842.jpg" alt="Sacred Amritsar event" loading="lazy"></div>
     </div>
     <div class="hero-grain"></div>
     <div class="hero-quote-bg">यत् भावो<br>तत् भवति</div>
@@ -853,26 +868,26 @@ footer { padding:80px 60px 40px; border-top:1px solid rgba(200,151,58,0.12); bac
 <!-- FILM STRIP -->
 <div class="film-strip-wrap">
     <div class="film-strip">
-        <div class="strip-frame"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/9dde7f78-97f6-418e-9407-05f8d6372286.jpg" alt="" loading="lazy"></div>
-        <div class="strip-frame"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/91940743-8572-43ef-b6d1-c423cb733801.jpg" alt="" loading="lazy"></div>
-        <div class="strip-frame"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/f0e9620e-02e2-4bb9-b884-7e90f479dc5f.jpg" alt="" loading="lazy"></div>
-        <div class="strip-frame"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/c1e69f41-ace2-4804-802c-970626a3c3ce.jpg" alt="" loading="lazy"></div>
-        <div class="strip-frame"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/7b120018-59b6-4151-bb03-c3cfab7eb09f.jpg" alt="" loading="lazy"></div>
-        <div class="strip-frame"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/b0c789f9-1c9f-4e34-b8bc-e053033b923b.jpg" alt="" loading="lazy"></div>
-        <div class="strip-frame"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/1bd0c5d5-33ed-4873-bd55-344aed0c0652.jpg" alt="" loading="lazy"></div>
-        <div class="strip-frame"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/009c91b2-fc5a-4834-b01c-43fb0f0bbbea.jpg" alt="" loading="lazy"></div>
-        <div class="strip-frame"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/20250218_140450.jpg" alt="" loading="lazy"></div>
-        <div class="strip-frame"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/20260113_185041.jpg" alt="" loading="lazy"></div>
-        <div class="strip-frame"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/9dde7f78-97f6-418e-9407-05f8d6372286.jpg" alt="" loading="lazy"></div>
-        <div class="strip-frame"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/91940743-8572-43ef-b6d1-c423cb733801.jpg" alt="" loading="lazy"></div>
-        <div class="strip-frame"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/f0e9620e-02e2-4bb9-b884-7e90f479dc5f.jpg" alt="" loading="lazy"></div>
-        <div class="strip-frame"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/c1e69f41-ace2-4804-802c-970626a3c3ce.jpg" alt="" loading="lazy"></div>
-        <div class="strip-frame"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/7b120018-59b6-4151-bb03-c3cfab7eb09f.jpg" alt="" loading="lazy"></div>
-        <div class="strip-frame"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/b0c789f9-1c9f-4e34-b8bc-e053033b923b.jpg" alt="" loading="lazy"></div>
-        <div class="strip-frame"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/1bd0c5d5-33ed-4873-bd55-344aed0c0652.jpg" alt="" loading="lazy"></div>
-        <div class="strip-frame"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/009c91b2-fc5a-4834-b01c-43fb0f0bbbea.jpg" alt="" loading="lazy"></div>
-        <div class="strip-frame"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/20250218_140450.jpg" alt="" loading="lazy"></div>
-        <div class="strip-frame"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/20260113_185041.jpg" alt="" loading="lazy"></div>
+        <div class="strip-frame"><img src="9dde7f78-97f6-418e-9407-05f8d6372286.jpg" alt="" loading="lazy"></div>
+        <div class="strip-frame"><img src="91940743-8572-43ef-b6d1-c423cb733801.jpg" alt="" loading="lazy"></div>
+        <div class="strip-frame"><img src="f0e9620e-02e2-4bb9-b884-7e90f479dc5f.jpg" alt="" loading="lazy"></div>
+        <div class="strip-frame"><img src="c1e69f41-ace2-4804-802c-970626a3c3ce.jpg" alt="" loading="lazy"></div>
+        <div class="strip-frame"><img src="7b120018-59b6-4151-bb03-c3cfab7eb09f.jpg" alt="" loading="lazy"></div>
+        <div class="strip-frame"><img src="b0c789f9-1c9f-4e34-b8bc-e053033b923b.jpg" alt="" loading="lazy"></div>
+        <div class="strip-frame"><img src="1bd0c5d5-33ed-4873-bd55-344aed0c0652.jpg" alt="" loading="lazy"></div>
+        <div class="strip-frame"><img src="009c91b2-fc5a-4834-b01c-43fb0f0bbbea.jpg" alt="" loading="lazy"></div>
+        <div class="strip-frame"><img src="20250218_140450.jpg" alt="" loading="lazy"></div>
+        <div class="strip-frame"><img src="20260113_185041.jpg" alt="" loading="lazy"></div>
+        <div class="strip-frame"><img src="9dde7f78-97f6-418e-9407-05f8d6372286.jpg" alt="" loading="lazy"></div>
+        <div class="strip-frame"><img src="91940743-8572-43ef-b6d1-c423cb733801.jpg" alt="" loading="lazy"></div>
+        <div class="strip-frame"><img src="f0e9620e-02e2-4bb9-b884-7e90f479dc5f.jpg" alt="" loading="lazy"></div>
+        <div class="strip-frame"><img src="c1e69f41-ace2-4804-802c-970626a3c3ce.jpg" alt="" loading="lazy"></div>
+        <div class="strip-frame"><img src="7b120018-59b6-4151-bb03-c3cfab7eb09f.jpg" alt="" loading="lazy"></div>
+        <div class="strip-frame"><img src="b0c789f9-1c9f-4e34-b8bc-e053033b923b.jpg" alt="" loading="lazy"></div>
+        <div class="strip-frame"><img src="1bd0c5d5-33ed-4873-bd55-344aed0c0652.jpg" alt="" loading="lazy"></div>
+        <div class="strip-frame"><img src="009c91b2-fc5a-4834-b01c-43fb0f0bbbea.jpg" alt="" loading="lazy"></div>
+        <div class="strip-frame"><img src="20250218_140450.jpg" alt="" loading="lazy"></div>
+        <div class="strip-frame"><img src="20260113_185041.jpg" alt="" loading="lazy"></div>
     </div>
 </div>
 
@@ -901,7 +916,7 @@ footer { padding:80px 60px 40px; border-top:1px solid rgba(200,151,58,0.12); bac
     <div class="about-sticky-wrap">
         <div class="about-sticky-left reveal">
             <div class="about-img-wrap">
-                <img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/Screenshot_20250316_180712_Photos.jpg" alt="Gungun Arora" class="about-img">
+                <img src="Screenshot_20250316_180712_Photos.jpg" alt="Gungun Arora" class="about-img">
                 <div class="about-img-fade"></div>
                 <div class="corner tl"></div><div class="corner tr"></div>
                 <div class="corner bl"></div><div class="corner br"></div>
@@ -980,34 +995,34 @@ footer { padding:80px 60px 40px; border-top:1px solid rgba(200,151,58,0.12); bac
 <div id="portfolio" class="exp-wrap">
     <!-- 01 PHOTOGRAPHY -->
     <div class="exp-section reveal">
-        <div class="exp-head" onclick="toggleExp(this)">
+        <div class="exp-head" role="button" tabindex="0" aria-expanded="false" onclick="toggleExp(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleExp(this)}">
             <div class="exp-head-l"><span class="exp-num">01</span><span class="exp-icon">📸</span><div><div class="exp-title">Photography</div><div class="exp-sub">Through My Lens · Macro · Documentary · Color Grading</div></div></div>
             <div class="exp-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
         </div>
         <div class="exp-body">
             <div class="section-opening-quote" style="padding:48px 60px 0;">"Beauty doesn't announce itself. It waits — in the curve of a petal, the weight of a dying leaf, the universe inside an iris. My camera doesn't hunt. <em>It listens.</em>"</div>
             <div class="auto-gallery">
-                <div class="ag-slide active"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/9dde7f78-97f6-418e-9407-05f8d6372286.jpg" alt="Photography" loading="lazy"></div>
-                <div class="ag-slide"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/91940743-8572-43ef-b6d1-c423cb733801.jpg" alt="Photography" loading="lazy"></div>
-                <div class="ag-slide"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/f0e9620e-02e2-4bb9-b884-7e90f479dc5f.jpg" alt="Photography" loading="lazy"></div>
-                <div class="ag-slide"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/c1e69f41-ace2-4804-802c-970626a3c3ce.jpg" alt="Photography" loading="lazy"></div>
-                <div class="ag-slide"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/7b120018-59b6-4151-bb03-c3cfab7eb09f.jpg" alt="Photography" loading="lazy"></div>
-                <div class="ag-slide"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/b0c789f9-1c9f-4e34-b8bc-e053033b923b.jpg" alt="Photography" loading="lazy"></div>
-                <div class="ag-slide"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/1bd0c5d5-33ed-4873-bd55-344aed0c0652.jpg" alt="Photography" loading="lazy"></div>
-                <div class="ag-slide"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/009c91b2-fc5a-4834-b01c-43fb0f0bbbea.jpg" alt="Photography" loading="lazy"></div>
-                <div class="ag-slide"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/15b187a8-3e43-44b0-9f4b-bc46827f0e4c.jpg" alt="Photography" loading="lazy"></div>
-                <div class="ag-slide"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/43cc652f-5073-478d-a5fc-14609e987d70.jpg" alt="Photography" loading="lazy"></div>
-                <div class="ag-slide"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/db559804-77a1-4536-a0d2-bfb383466633.jpg" alt="Photography" loading="lazy"></div>
-                <div class="ag-slide"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/bf20caf0-963e-466e-839d-d2be016d0b1c.jpg" alt="Photography" loading="lazy"></div>
-                <div class="ag-slide"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/dc8a5a37-3672-44de-8456-291596eb0243.jpg" alt="Photography" loading="lazy"></div>
-                <div class="ag-slide"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/20250218_140450.jpg" alt="Photography" loading="lazy"></div>
-                <div class="ag-slide"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/20260113_185041.jpg" alt="Photography" loading="lazy"></div>
-                <div class="ag-slide"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/20250401_141928.jpg" alt="Photography" loading="lazy"></div>
-                <div class="ag-slide"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/20250401_142046.jpg" alt="Photography" loading="lazy"></div>
-                <div class="ag-slide"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/20250203_150222.jpg" alt="Photography" loading="lazy"></div>
-                <div class="ag-slide"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/20250401_142720(0).jpg" alt="Photography" loading="lazy"></div>
-                <div class="ag-slide"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/20250209_172648_resized.jpg" alt="Photography" loading="lazy"></div>
-                <div class="ag-slide"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/20250206_141357.jpg" alt="Photography" loading="lazy"></div>
+                <div class="ag-slide active"><img src="9dde7f78-97f6-418e-9407-05f8d6372286.jpg" alt="Photography" loading="lazy"></div>
+                <div class="ag-slide"><img src="91940743-8572-43ef-b6d1-c423cb733801.jpg" alt="Photography" loading="lazy"></div>
+                <div class="ag-slide"><img src="f0e9620e-02e2-4bb9-b884-7e90f479dc5f.jpg" alt="Photography" loading="lazy"></div>
+                <div class="ag-slide"><img src="c1e69f41-ace2-4804-802c-970626a3c3ce.jpg" alt="Photography" loading="lazy"></div>
+                <div class="ag-slide"><img src="7b120018-59b6-4151-bb03-c3cfab7eb09f.jpg" alt="Photography" loading="lazy"></div>
+                <div class="ag-slide"><img src="b0c789f9-1c9f-4e34-b8bc-e053033b923b.jpg" alt="Photography" loading="lazy"></div>
+                <div class="ag-slide"><img src="1bd0c5d5-33ed-4873-bd55-344aed0c0652.jpg" alt="Photography" loading="lazy"></div>
+                <div class="ag-slide"><img src="009c91b2-fc5a-4834-b01c-43fb0f0bbbea.jpg" alt="Photography" loading="lazy"></div>
+                <div class="ag-slide"><img src="15b187a8-3e43-44b0-9f4b-bc46827f0e4c.jpg" alt="Photography" loading="lazy"></div>
+                <div class="ag-slide"><img src="43cc652f-5073-478d-a5fc-14609e987d70.jpg" alt="Photography" loading="lazy"></div>
+                <div class="ag-slide"><img src="db559804-77a1-4536-a0d2-bfb383466633.jpg" alt="Photography" loading="lazy"></div>
+                <div class="ag-slide"><img src="bf20caf0-963e-466e-839d-d2be016d0b1c.jpg" alt="Photography" loading="lazy"></div>
+                <div class="ag-slide"><img src="dc8a5a37-3672-44de-8456-291596eb0243.jpg" alt="Photography" loading="lazy"></div>
+                <div class="ag-slide"><img src="20250218_140450.jpg" alt="Photography" loading="lazy"></div>
+                <div class="ag-slide"><img src="20260113_185041.jpg" alt="Photography" loading="lazy"></div>
+                <div class="ag-slide"><img src="20250401_141928.jpg" alt="Photography" loading="lazy"></div>
+                <div class="ag-slide"><img src="20250401_142046.jpg" alt="Photography" loading="lazy"></div>
+                <div class="ag-slide"><img src="20250203_150222.jpg" alt="Photography" loading="lazy"></div>
+                <div class="ag-slide"><img src="20250401_142720(0).jpg" alt="Photography" loading="lazy"></div>
+                <div class="ag-slide"><img src="20250209_172648_resized.jpg" alt="Photography" loading="lazy"></div>
+                <div class="ag-slide"><img src="20250206_141357.jpg" alt="Photography" loading="lazy"></div>
             </div>
             <div class="ag-ui">
                 <div class="ag-counter" id="agCounter">01</div>
@@ -1016,26 +1031,26 @@ footer { padding:80px 60px 40px; border-top:1px solid rgba(200,151,58,0.12); bac
             </div>
             <div class="hstrip-wrap">
                 <div class="hstrip-track">
-                    <div class="hstrip-frame"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/9dde7f78-97f6-418e-9407-05f8d6372286.jpg" alt="" loading="lazy"></div>
-                    <div class="hstrip-frame"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/91940743-8572-43ef-b6d1-c423cb733801.jpg" alt="" loading="lazy"></div>
-                    <div class="hstrip-frame"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/f0e9620e-02e2-4bb9-b884-7e90f479dc5f.jpg" alt="" loading="lazy"></div>
-                    <div class="hstrip-frame"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/c1e69f41-ace2-4804-802c-970626a3c3ce.jpg" alt="" loading="lazy"></div>
-                    <div class="hstrip-frame"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/7b120018-59b6-4151-bb03-c3cfab7eb09f.jpg" alt="" loading="lazy"></div>
-                    <div class="hstrip-frame"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/b0c789f9-1c9f-4e34-b8bc-e053033b923b.jpg" alt="" loading="lazy"></div>
-                    <div class="hstrip-frame"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/1bd0c5d5-33ed-4873-bd55-344aed0c0652.jpg" alt="" loading="lazy"></div>
-                    <div class="hstrip-frame"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/009c91b2-fc5a-4834-b01c-43fb0f0bbbea.jpg" alt="" loading="lazy"></div>
-                    <div class="hstrip-frame"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/20250218_140450.jpg" alt="" loading="lazy"></div>
-                    <div class="hstrip-frame"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/20260113_185041.jpg" alt="" loading="lazy"></div>
-                    <div class="hstrip-frame"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/9dde7f78-97f6-418e-9407-05f8d6372286.jpg" alt="" loading="lazy"></div>
-                    <div class="hstrip-frame"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/91940743-8572-43ef-b6d1-c423cb733801.jpg" alt="" loading="lazy"></div>
-                    <div class="hstrip-frame"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/f0e9620e-02e2-4bb9-b884-7e90f479dc5f.jpg" alt="" loading="lazy"></div>
-                    <div class="hstrip-frame"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/c1e69f41-ace2-4804-802c-970626a3c3ce.jpg" alt="" loading="lazy"></div>
-                    <div class="hstrip-frame"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/7b120018-59b6-4151-bb03-c3cfab7eb09f.jpg" alt="" loading="lazy"></div>
-                    <div class="hstrip-frame"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/b0c789f9-1c9f-4e34-b8bc-e053033b923b.jpg" alt="" loading="lazy"></div>
-                    <div class="hstrip-frame"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/1bd0c5d5-33ed-4873-bd55-344aed0c0652.jpg" alt="" loading="lazy"></div>
-                    <div class="hstrip-frame"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/009c91b2-fc5a-4834-b01c-43fb0f0bbbea.jpg" alt="" loading="lazy"></div>
-                    <div class="hstrip-frame"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/20250218_140450.jpg" alt="" loading="lazy"></div>
-                    <div class="hstrip-frame"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/20260113_185041.jpg" alt="" loading="lazy"></div>
+                    <div class="hstrip-frame"><img src="9dde7f78-97f6-418e-9407-05f8d6372286.jpg" alt="" loading="lazy"></div>
+                    <div class="hstrip-frame"><img src="91940743-8572-43ef-b6d1-c423cb733801.jpg" alt="" loading="lazy"></div>
+                    <div class="hstrip-frame"><img src="f0e9620e-02e2-4bb9-b884-7e90f479dc5f.jpg" alt="" loading="lazy"></div>
+                    <div class="hstrip-frame"><img src="c1e69f41-ace2-4804-802c-970626a3c3ce.jpg" alt="" loading="lazy"></div>
+                    <div class="hstrip-frame"><img src="7b120018-59b6-4151-bb03-c3cfab7eb09f.jpg" alt="" loading="lazy"></div>
+                    <div class="hstrip-frame"><img src="b0c789f9-1c9f-4e34-b8bc-e053033b923b.jpg" alt="" loading="lazy"></div>
+                    <div class="hstrip-frame"><img src="1bd0c5d5-33ed-4873-bd55-344aed0c0652.jpg" alt="" loading="lazy"></div>
+                    <div class="hstrip-frame"><img src="009c91b2-fc5a-4834-b01c-43fb0f0bbbea.jpg" alt="" loading="lazy"></div>
+                    <div class="hstrip-frame"><img src="20250218_140450.jpg" alt="" loading="lazy"></div>
+                    <div class="hstrip-frame"><img src="20260113_185041.jpg" alt="" loading="lazy"></div>
+                    <div class="hstrip-frame"><img src="9dde7f78-97f6-418e-9407-05f8d6372286.jpg" alt="" loading="lazy"></div>
+                    <div class="hstrip-frame"><img src="91940743-8572-43ef-b6d1-c423cb733801.jpg" alt="" loading="lazy"></div>
+                    <div class="hstrip-frame"><img src="f0e9620e-02e2-4bb9-b884-7e90f479dc5f.jpg" alt="" loading="lazy"></div>
+                    <div class="hstrip-frame"><img src="c1e69f41-ace2-4804-802c-970626a3c3ce.jpg" alt="" loading="lazy"></div>
+                    <div class="hstrip-frame"><img src="7b120018-59b6-4151-bb03-c3cfab7eb09f.jpg" alt="" loading="lazy"></div>
+                    <div class="hstrip-frame"><img src="b0c789f9-1c9f-4e34-b8bc-e053033b923b.jpg" alt="" loading="lazy"></div>
+                    <div class="hstrip-frame"><img src="1bd0c5d5-33ed-4873-bd55-344aed0c0652.jpg" alt="" loading="lazy"></div>
+                    <div class="hstrip-frame"><img src="009c91b2-fc5a-4834-b01c-43fb0f0bbbea.jpg" alt="" loading="lazy"></div>
+                    <div class="hstrip-frame"><img src="20250218_140450.jpg" alt="" loading="lazy"></div>
+                    <div class="hstrip-frame"><img src="20260113_185041.jpg" alt="" loading="lazy"></div>
                 </div>
             </div>
             <div class="gallery-caption-box"><a href="https://instagram.com/clickswithgg" target="_blank" class="btn-silk">See More on @clickswithgg ↗</a></div>
@@ -1044,12 +1059,26 @@ footer { padding:80px 60px 40px; border-top:1px solid rgba(200,151,58,0.12); bac
 
     <!-- 02 FILMS -->
     <div class="exp-section reveal" id="films-sec">
-        <div class="exp-head" onclick="toggleExp(this)">
+        <div class="exp-head" role="button" tabindex="0" aria-expanded="false" onclick="toggleExp(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleExp(this)}">
             <div class="exp-head-l"><span class="exp-num">02</span><span class="exp-icon">🎬</span><div><div class="exp-title">Cinematography & Films</div><div class="exp-sub">Dhagar Dhun · Antim Darpan · Behind The Scenes</div></div></div>
             <div class="exp-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
         </div>
         <div class="exp-body">
             <div class="exp-inner">
+                <section class="internship-block" aria-label="PICK Films">
+                <div class="internship-kicker">Direction &amp; Production Intern · Mid-November · 3 days</div>
+                <h3 class="internship-title">PICK Films</h3>
+                <p class="internship-copy">On an advertising film set, I supported the first and second assistant directors with their day-to-day tasks: communicating across departments, checking in and looking after cast members, and helping keep information moving on set. Three days immersed in production gave me an inside view of direction and production in the advertising film industry.</p>
+                <div class="internship-gallery">
+                    <img src="assets/internships/PICK FILMS 1.jpeg" alt="Behind the scenes during the PICK Films internship — photo 1" loading="lazy">
+                    <img src="assets/internships/PICK FILMS 3.jpeg" alt="Behind the scenes during the PICK Films internship — photo 2" loading="lazy">
+                    <img src="assets/internships/PICK FILMS 4.jpeg" alt="Behind the scenes during the PICK Films internship — photo 3" loading="lazy">
+                    <img src="assets/internships/PICK FILMS 5.jpeg" alt="Behind the scenes during the PICK Films internship — photo 4" loading="lazy">
+                    <img src="assets/internships/PICK FILMS 6.jpeg" alt="Behind the scenes during the PICK Films internship — photo 5" loading="lazy">
+                    <img src="assets/internships/PICK FILMS 7.jpeg" alt="Behind the scenes during the PICK Films internship — photo 6" loading="lazy">
+                    <img src="assets/internships/PICKFILMS 2.jpeg" alt="Behind the scenes during the PICK Films internship — photo 7" loading="lazy">
+                </div>
+            </section>
                 <div class="section-opening-quote">"My films don't explain — they <em>immerse.</em> Rich in culture, raw in emotion, intentional down to the last cut."</div>
                 <div class="films-grid">
                     <div>
@@ -1067,12 +1096,12 @@ footer { padding:80px 60px 40px; border-top:1px solid rgba(200,151,58,0.12); bac
                 </div>
                 <div class="bts-label">Behind The Scenes · On Set</div>
                 <div class="bts-reel">
-                    <div class="bts-cell"><video muted loop playsinline controls preload="metadata"><source src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/Snapchat-1260649486.mp4" type="video/mp4"></video></div>
-                    <div class="bts-cell"><video muted loop playsinline controls preload="metadata"><source src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/A001C00105_260327_646V.MP4" type="video/mp4"></video></div>
-                    <div class="bts-cell"><video muted loop playsinline controls preload="metadata"><source src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/A001C00107_260327_646V~2.mp4" type="video/mp4"></video></div>
-                    <div class="bts-cell"><video muted loop playsinline controls preload="metadata"><source src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/A001C00109_260327_646V~2.mp4" type="video/mp4"></video></div>
-                    <div class="bts-cell"><video muted loop playsinline controls preload="metadata"><source src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/A001C00094_260327_646V.mp4" type="video/mp4"></video></div>
-                    <div class="bts-cell"><video muted loop playsinline controls preload="metadata"><source src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/A001C00095_260327_646V2.mp4" type="video/mp4"></video></div>
+                    <div class="bts-cell"><video muted loop playsinline controls preload="none"><source src="Snapchat-1260649486.mp4" type="video/mp4"></video></div>
+                    <div class="bts-cell"><video muted loop playsinline controls preload="none"><source src="A001C00105_260327_646V.MP4" type="video/mp4"></video></div>
+                    <div class="bts-cell"><video muted loop playsinline controls preload="none"><source src="A001C00107_260327_646V~2.mp4" type="video/mp4"></video></div>
+                    <div class="bts-cell"><video muted loop playsinline controls preload="none"><source src="A001C00109_260327_646V~2.mp4" type="video/mp4"></video></div>
+                    <div class="bts-cell"><video muted loop playsinline controls preload="none"><source src="A001C00094_260327_646V.mp4" type="video/mp4"></video></div>
+                    <div class="bts-cell"><video muted loop playsinline controls preload="none"><source src="A001C00095_260327_646V2.mp4" type="video/mp4"></video></div>
                 </div>
             </div>
         </div>
@@ -1080,22 +1109,35 @@ footer { padding:80px 60px 40px; border-top:1px solid rgba(200,151,58,0.12); bac
 
     <!-- 03 JOURNALISM -->
     <div class="exp-section reveal">
-        <div class="exp-head" onclick="toggleExp(this)">
+        <div class="exp-head" role="button" tabindex="0" aria-expanded="false" onclick="toggleExp(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleExp(this)}">
             <div class="exp-head-l"><span class="exp-num">03</span><span class="exp-icon">🗞️</span><div><div class="exp-title">Journalism</div><div class="exp-sub">The Tribune · Published Work · Blogs With GG · Tea With GG</div></div></div>
             <div class="exp-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
         </div>
         <div class="exp-body">
             <div class="exp-inner">
+            <section class="internship-block" aria-label="PITEX 2026">
+                <div class="internship-kicker">Journalism &amp; PR Intern · 3–7 December 2026 · Amritsar</div>
+                <h3 class="internship-title">PITEX 2026</h3>
+                <p class="internship-copy">During this five-day internship at PITEX, organised by PHDCCI, I visited exhibition pavilions, covered exhibitor stands and wrote reports for the official PITEX newsletter. With more than 520 exhibitor stands, the trade exhibition gave me the chance to connect with people across the events and media industries while bringing exhibitors’ stories to readers.</p>
+                <div class="internship-gallery">
+                    <img src="assets/internships/PITEX 3 .jpeg" alt="PITEX 2026 internship and newsletter — photo 1" loading="lazy">
+                    <img src="assets/internships/PITEX 4.jpeg" alt="PITEX 2026 internship and newsletter — photo 2" loading="lazy">
+                    <img src="assets/internships/PITEX 6 .jpeg" alt="PITEX 2026 internship and newsletter — photo 3" loading="lazy">
+                    <img src="assets/internships/PITEX.jpeg" alt="PITEX 2026 internship and newsletter — photo 4" loading="lazy">
+                    <img src="assets/internships/PITEX1.jpeg" alt="PITEX 2026 internship and newsletter — photo 5" loading="lazy">
+                    <img src="assets/internships/PITEX2.jpeg" alt="PITEX 2026 internship and newsletter — photo 6" loading="lazy">
+                </div>
+            </section>
                 <div class="section-opening-quote">"I was told I had the instincts of a natural anchor. I went home and <em>decided to take that seriously.</em>"</div>
                 <div class="exp-cards">
                     <div class="exp-card"><div class="exp-org">The Tribune</div><div class="exp-role">Journalism Intern · Amritsar Branch</div><div class="exp-date">2025 — Present</div><p class="exp-desc">One of India's most respected national newsrooms. Research. Drafting. Editorial coordination. Fact-checking. Story development. Publication.</p><div class="exp-quote">"Every day in this newsroom teaches me something that no classroom could."</div></div>
                 </div>
                 <div style="font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:16px;">Published Work · Bylines</div>
                 <div class="tribune-full">
-                    <div class="trib-full-cell"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/IMG-20260619-WA0002.jpg" alt="Tribune article" loading="lazy"><div class="trib-full-caption"><div class="trib-full-tag">Published · The Tribune · Amritsar</div></div></div>
-                    <div class="trib-full-cell"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/IMG-20260619-WA0000.jpg" alt="Tribune article" loading="lazy"><div class="trib-full-caption"><div class="trib-full-tag">Published · The Tribune · Amritsar</div></div></div>
-                    <div class="trib-full-cell"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/IMG-20260412-WA0004.jpg" alt="Tribune article" loading="lazy"><div class="trib-full-caption"><div class="trib-full-tag">Published · The Tribune · Amritsar</div></div></div>
-                    <div class="trib-full-cell"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/IMG-20260619-WA0001.jpg" alt="Tribune article" loading="lazy"><div class="trib-full-caption"><div class="trib-full-tag">Published · The Tribune · Amritsar</div></div></div>
+                    <div class="trib-full-cell"><img src="IMG-20260619-WA0002.jpg" alt="Tribune article" loading="lazy"><div class="trib-full-caption"><div class="trib-full-tag">Published · The Tribune · Amritsar</div></div></div>
+                    <div class="trib-full-cell"><img src="IMG-20260619-WA0000.jpg" alt="Tribune article" loading="lazy"><div class="trib-full-caption"><div class="trib-full-tag">Published · The Tribune · Amritsar</div></div></div>
+                    <div class="trib-full-cell"><img src="IMG-20260412-WA0004.jpg" alt="Tribune article" loading="lazy"><div class="trib-full-caption"><div class="trib-full-tag">Published · The Tribune · Amritsar</div></div></div>
+                    <div class="trib-full-cell"><img src="IMG-20260619-WA0001.jpg" alt="Tribune article" loading="lazy"><div class="trib-full-caption"><div class="trib-full-tag">Published · The Tribune · Amritsar</div></div></div>
                 </div>
                 <div style="font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-top:52px;">The Writing</div>
                 <div class="blogs-duo">
@@ -1108,7 +1150,7 @@ footer { padding:80px 60px 40px; border-top:1px solid rgba(200,151,58,0.12); bac
 
     <!-- 04 EVENT MANAGEMENT -->
     <div class="exp-section reveal">
-        <div class="exp-head" onclick="toggleExp(this)">
+        <div class="exp-head" role="button" tabindex="0" aria-expanded="false" onclick="toggleExp(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleExp(this)}">
             <div class="exp-head-l"><span class="exp-num">04</span><span class="exp-icon">🎪</span><div><div class="exp-title">Event Management</div><div class="exp-sub">Sacred Amritsar · Teamwork Arts · Stage Hosting</div></div></div>
             <div class="exp-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
         </div>
@@ -1121,10 +1163,10 @@ footer { padding:80px 60px 40px; border-top:1px solid rgba(200,151,58,0.12); bac
                 </div>
                 <div style="font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--blush);margin-bottom:20px;">Sacred Amritsar · The Event</div>
                 <div class="sacred-layout">
-                    <div class="sacred-main"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/20260220_135842.jpg" alt="Sacred Amritsar" loading="lazy"></div>
+                    <div class="sacred-main"><img src="20260220_135842.jpg" alt="Sacred Amritsar" loading="lazy"></div>
                     <div class="sacred-side">
-                        <div class="sacred-side-item"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/20260220_202313.jpg" alt="Sacred Amritsar" loading="lazy"></div>
-                        <div class="sacred-side-item"><img src="https://raw.githubusercontent.com/TeaWithGG/teawithgg.github.io/main/75dea88e-4b55-4b21-ad3b-331e95e8b67a.jpg" alt="Sacred Amritsar" loading="lazy"></div>
+                        <div class="sacred-side-item"><img src="20260220_202313.jpg" alt="Sacred Amritsar" loading="lazy"></div>
+                        <div class="sacred-side-item"><img src="75dea88e-4b55-4b21-ad3b-331e95e8b67a.jpg" alt="Sacred Amritsar" loading="lazy"></div>
                     </div>
                 </div>
             </div>
@@ -1133,7 +1175,7 @@ footer { padding:80px 60px 40px; border-top:1px solid rgba(200,151,58,0.12); bac
 
     <!-- 05 PUBLIC SPEAKING -->
     <div class="exp-section reveal">
-        <div class="exp-head" onclick="toggleExp(this)">
+        <div class="exp-head" role="button" tabindex="0" aria-expanded="false" onclick="toggleExp(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleExp(this)}">
             <div class="exp-head-l"><span class="exp-num">05</span><span class="exp-icon">🎤</span><div><div class="exp-title">Public Speaking</div><div class="exp-sub">Debate · Keynote · Stage Hosting · Performance</div></div></div>
             <div class="exp-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
         </div>
@@ -1443,9 +1485,15 @@ window.addEventListener('scroll',()=>{
 function toggleMenu(){
     document.getElementById('burger').classList.toggle('open');
     document.getElementById('mobileMenu').classList.toggle('open');
+    const burger=document.getElementById('burger');
+    const opened=burger.classList.contains('open');
+    burger.setAttribute('aria-expanded',String(opened));
+    burger.setAttribute('aria-label',opened?'Close menu':'Open menu');
 }
 function closeMenu(){
     document.getElementById('burger').classList.remove('open');
+    document.getElementById('burger').setAttribute('aria-expanded','false');
+    document.getElementById('burger').setAttribute('aria-label','Open menu');
     document.getElementById('mobileMenu').classList.remove('open');
 }
 
@@ -1454,6 +1502,7 @@ function toggleExp(header){
     const body=header.nextElementSibling;
     const open=body.classList.contains('open');
     header.classList.toggle('active',!open);
+    header.setAttribute('aria-expanded',String(!open));
     body.classList.toggle('open',!open);
     if(!open){
         setTimeout(()=>{
@@ -1599,6 +1648,7 @@ document.getElementById('contactForm').addEventListener('submit',async function(
 
 /* ===== KEYBOARD GALLERY NAV ===== */
 document.addEventListener('keydown',e=>{
+    if (/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName) || e.target.isContentEditable) return;
     if(e.key==='ArrowLeft') agNav(-1);
     if(e.key==='ArrowRight') agNav(1);
 });
@@ -1623,7 +1673,7 @@ async function fetchTestimonials(force){
 function escapeHTML(str){
     const div=document.createElement('div');
     div.textContent=str||'';
-    return div.innerHTML;
+    return div.innerHTML.replace(/"/g,'&quot;').replace(/'/g,'&#39;');
 }
 
 async function renderTestimonials(force){
@@ -1645,11 +1695,11 @@ async function renderTestimonials(force){
         slide.className='testimonial-slide'+(isFirst?' active':'');
 
         let avatarHTML;
-        if(t.photo&&t.photo.length>10){
-            avatarHTML='<img src="'+t.photo+'" alt="'+escapeHTML(t.name)+'" class="testimonial-avatar">';
+        if(t.photo && /^(data:image\/(png|jpeg|gif|webp);base64,[a-z0-9+/=]+|https:\/\/[^\s]+)$/i.test(t.photo)){
+            avatarHTML='<img src="'+escapeHTML(t.photo)+'" alt="'+escapeHTML(t.name)+'" class="testimonial-avatar">';
         } else {
             const initial=t.name?t.name.charAt(0).toUpperCase():'?';
-            avatarHTML='<div class="testimonial-avatar-placeholder">'+initial+'</div>';
+            avatarHTML='<div class="testimonial-avatar-placeholder">'+escapeHTML(initial)+'</div>';
         }
 
         const dateStr=t.date?new Date(t.date).toLocaleDateString('en-IN',{year:'numeric',month:'short',day:'numeric'}):'';
@@ -1709,6 +1759,9 @@ function goToTestimonial(index){
 function previewTestimonialPhoto(input){
     const preview=document.getElementById('tPhotoPreview');
     const nameEl=document.getElementById('tPhotoName');
+    preview.removeAttribute('src');
+    preview.style.display='none';
+    nameEl.textContent='';
     if(input.files&&input.files[0]){
         const file=input.files[0];
         if(file.size>500000){
@@ -1743,7 +1796,7 @@ document.getElementById('testimonialForm').addEventListener('submit', async func
         const message  = document.getElementById('tMessage').value.trim();
         const relation = document.getElementById('tRelation').value;
         const preview  = document.getElementById('tPhotoPreview');
-        const photo    = preview && preview.style.display !== 'none' ? preview.src : '';
+        const photo    = document.getElementById('tPhoto').files.length && preview.style.display === 'block' ? preview.src : '';
 
         if (!name || !message) { throw new Error('required'); }
 
@@ -1754,12 +1807,10 @@ document.getElementById('testimonialForm').addEventListener('submit', async func
             body: JSON.stringify({ name, role, org, message, relation, photo })
         });
 
-        /* no-cors always works — we assume success */
+        /* The opaque response cannot confirm whether the service accepted the submission. */
+        success.textContent = 'Your testimonial was sent, but we could not confirm delivery. Please check back later.';
         success.classList.add('show');
-        this.reset();
-        if (preview) { preview.style.display = 'none'; }
-        document.getElementById('tPhotoName').textContent = '';
-        btn.textContent = 'Testimonial Submitted ✓';
+        btn.textContent = 'Request sent';
 
         setTimeout(async () => { await renderTestimonials(true); }, 3000);
         setTimeout(() => {

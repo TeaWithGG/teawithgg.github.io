@@ -196,7 +196,7 @@ const TESTIMONIALS_API = 'https://script.google.com/macros/s/AKfycbwaykl4zUuPMdO
 function escapeHTML(str) {
     const div = document.createElement('div');
     div.textContent = str || '';
-    return div.innerHTML;
+    return div.innerHTML.replace(/"/g,'&quot;').replace(/'/g,'&#39;');
 }
 
 async function loadAllTestimonials() {
@@ -226,11 +226,11 @@ async function loadAllTestimonials() {
 
         testimonials.forEach(t => {
             let avatarHTML;
-            if (t.photo && t.photo.length > 10) {
-                avatarHTML = '<img src="' + t.photo + '" alt="' + escapeHTML(t.name) + '" class="t-page-avatar">';
+            if (t.photo && /^(data:image\/(png|jpeg|gif|webp);base64,[a-z0-9+/=]+|https:\/\/[^\s]+)$/i.test(t.photo)) {
+                avatarHTML = '<img src="' + escapeHTML(t.photo) + '" alt="' + escapeHTML(t.name) + '" class="t-page-avatar">';
             } else {
                 const initial = t.name ? t.name.charAt(0).toUpperCase() : '?';
-                avatarHTML = '<div class="t-page-avatar-placeholder">' + initial + '</div>';
+                avatarHTML = '<div class="t-page-avatar-placeholder">' + escapeHTML(initial) + '</div>';
             }
 
             const dateStr = t.date
