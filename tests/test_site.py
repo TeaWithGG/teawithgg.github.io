@@ -35,11 +35,34 @@ class SiteTests(unittest.TestCase):
                     result = subprocess.run(['node', '--check'], input=script, text=True, capture_output=True)
                     self.assertEqual(result.returncode, 0, result.stderr)
 
+    def test_testimonial_pages_use_same_deployment(self):
+        urls = []
+        for page in PAGES:
+            text = (ROOT / page).read_text()
+            match = re.search(r"const TESTIMONIALS_API\s*=\s*'([^']+)'", text)
+            self.assertIsNotNone(match)
+            urls.append(match.group(1))
+        self.assertEqual(urls[0], urls[1])
+
     def test_testimonial_images_are_escaped(self):
         for page in PAGES:
             text = (ROOT / page).read_text()
             self.assertIn('escapeHTML(t.photo)', text)
             self.assertIn('escapeHTML(initial)', text)
+
+    def test_experience_has_distinct_sections_and_disclosures(self):
+        text = (ROOT / 'index.html').read_text()
+        for anchor in ('experience', 'pick-films-internship', 'pitex-internship'):
+            self.assertEqual(text.count('id="' + anchor + '"'), 1)
+        self.assertEqual(text.count('<details class="more-photos">'), 2)
+        self.assertIn('href="#experience"', text)
+
+    def test_direct_work_links_open_accordions(self):
+        text = (ROOT / 'index.html').read_text()
+        for anchor in ('films-sec', 'journalism-sec', 'photography-sec'):
+            self.assertIn('id="' + anchor + '"', text)
+            self.assertIn('href="#' + anchor + '"', text)
+        self.assertIn("window.addEventListener('hashchange',openLinkedWork)", text)
 
     def test_internships_are_present(self):
         text = (ROOT / 'index.html').read_text()

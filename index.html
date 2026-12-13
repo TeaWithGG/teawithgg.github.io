@@ -779,6 +779,40 @@ footer { padding:80px 60px 40px; border-top:1px solid rgba(200,151,58,0.12); bac
 .internship-gallery img { display:block; width:100%; height:240px; object-fit:cover; }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; scroll-behavior:auto !important; } }
 
+
+/* A quieter, more scannable introduction to recent work. */
+#experience { background:var(--bg2); padding:110px 6%; scroll-margin-top:90px; }
+.experience-inner { max-width:1320px; margin:auto; }
+.experience-heading { max-width:690px; margin-bottom:56px; }
+.experience-heading p, .work-heading p { color:var(--text-dim); font-size:15px; line-height:1.8; }
+.experience-card { display:grid; grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr); gap:clamp(32px,5vw,80px); align-items:start; padding:55px 0; border-top:1px solid rgba(200,151,58,.2); scroll-margin-top:100px; }
+.experience-number { color:var(--gold); font-size:10px; letter-spacing:3px; text-transform:uppercase; }
+.experience-copy h3 { font-family:'Cormorant Garamond',serif; color:var(--parchment); font-weight:400; font-size:clamp(38px,4vw,58px); margin:16px 0 10px; line-height:1.05; }
+.experience-meta { color:var(--gold) !important; font-size:11px !important; letter-spacing:1px; text-transform:uppercase; }
+.experience-copy p { color:var(--text); opacity:.85; font-size:15px; line-height:1.9; margin-top:22px; }
+.experience-gallery { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; }
+.experience-gallery img { width:100%; height:230px; display:block; object-fit:cover; }
+.more-photos { margin-top:18px; }
+.more-photos summary { color:var(--gold); font-size:11px; letter-spacing:1.5px; text-transform:uppercase; cursor:pointer; width:fit-content; padding:8px 0; }
+.more-photos summary:focus-visible,.work-links a:focus-visible { outline:2px solid var(--gold); outline-offset:4px; }
+.extra-gallery { margin-top:14px; }
+.work-heading { padding:80px 6% 45px; max-width:1320px; margin:auto; }
+.work-links { display:flex; flex-wrap:wrap; gap:12px; margin-top:26px; }
+.work-links a { color:var(--gold); border:1px solid rgba(200,151,58,.25); padding:12px 20px; font-size:11px; letter-spacing:1px; text-decoration:none; }
+.work-links a:hover { background:rgba(200,151,58,.1); }
+.tl-header { padding:80px 24px 45px; }
+.timeline-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1px; max-width:1320px; margin:auto; padding:0 6% 80px; }
+.tl-chapter { min-height:0; align-items:stretch; }
+.tl-content, .tl-chapter:nth-child(even) .tl-content { margin:0; padding:36px; max-width:none; }
+.tl-chapter-watermark,.tl-scroll-hint { display:none; }
+.tl-chapter-label { margin-bottom:20px; }
+.tl-emoji { font-size:25px; margin-bottom:15px; }
+.tl-title { font-size:clamp(27px,2.5vw,38px); margin-bottom:14px; }
+.tl-body { font-size:14px; line-height:1.8; margin-bottom:20px; }
+#films-sec, #journalism-sec, #photography-sec, #portfolio { scroll-margin-top:85px; }
+@media (max-width:900px) { .timeline-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .experience-card { grid-template-columns:1fr; gap:24px; } }
+@media (max-width:600px) { #experience { padding:75px 24px; } .experience-card { padding:38px 0; } .experience-gallery { gap:6px; } .experience-gallery img { height:150px; } .timeline-grid { grid-template-columns:1fr; padding:0 24px 60px; } .tl-content, .tl-chapter:nth-child(even) .tl-content { padding:30px 24px; } .work-heading { padding:65px 24px 35px; } }
+
 </style>
 <noscript><style>.exp-body { max-height:none; overflow:visible; } .mobile-menu { position:static; opacity:1; pointer-events:auto; }</style></noscript>
 </head>
@@ -799,6 +833,7 @@ footer { padding:80px 60px 40px; border-top:1px solid rgba(200,151,58,0.12); bac
 <div class="mobile-menu" id="mobileMenu">
     <a href="#about" onclick="closeMenu()">About</a>
     <a href="#timeline" onclick="closeMenu()">Journey</a>
+    <a href="#experience" onclick="closeMenu()">Internships</a>
     <a href="#portfolio" onclick="closeMenu()">Work</a>
     <a href="#awards-sec" onclick="closeMenu()">Awards</a>
     <a href="#testimonials" onclick="closeMenu()">Testimonials</a>
@@ -858,7 +893,7 @@ footer { padding:80px 60px 40px; border-top:1px solid rgba(200,151,58,0.12); bac
             <span class="role-pill">Video Editor</span><span class="role-pill">AI Fluent</span>
         </div>
         <div class="hero-ctas">
-            <a href="#films-sec" class="btn-silk">Watch My Films</a>
+            <a href="#experience" class="btn-silk">Explore My Internships</a>
             <a href="#portfolio" class="btn-wine">View My Work</a>
         </div>
         <div class="hero-scroll-row"><div class="scroll-line"></div><span class="scroll-txt">Scroll to explore</span></div>
@@ -911,6 +946,58 @@ footer { padding:80px 60px 40px; border-top:1px solid rgba(200,151,58,0.12); bac
     </div>
 </div>
 
+<!-- RECENT EXPERIENCE -->
+<section id="experience" aria-labelledby="experience-heading">
+    <div class="experience-inner">
+        <div class="experience-heading">
+            <div class="eyebrow">On assignment · On set</div>
+            <h2 class="sec-title" id="experience-heading">Recent <em>experience.</em></h2>
+            <p>Two internships, two different worlds — and more stories to tell.</p>
+        </div>
+        <article class="experience-card" id="pitex-internship">
+            <div class="experience-copy">
+                <span class="experience-number">01 / Journalism &amp; PR</span>
+                <h3>PITEX 2026</h3>
+                <p class="experience-meta">Journalism &amp; PR Intern · 3–7 December 2026 · Amritsar</p>
+                <p>At PHDCCI’s five-day trade exhibition, I visited pavilions, covered exhibitor stands and wrote reports for the official PITEX newsletter. With over 520 stands, it was an opportunity to tell exhibitors’ stories and connect with the media and events industries.</p>
+            </div>
+            <div class="experience-media">
+                <div class="experience-gallery">
+                    <img src="assets/internships/PITEX1.jpeg" alt="Crowds at the PITEX 2026 exhibition" loading="lazy">
+                    <img src="assets/internships/PITEX 6 .jpeg" alt="Gungun at PITEX 2026" loading="lazy">
+                    <img src="assets/internships/PITEX.jpeg" alt="PITEX newsletter featuring Gungun's byline" loading="lazy">
+                </div>
+                <details class="more-photos"><summary>See more PITEX photos</summary><div class="experience-gallery extra-gallery">
+                    <img src="assets/internships/PITEX2.jpeg" alt="A panel at PITEX 2026" loading="lazy">
+                    <img src="assets/internships/PITEX 3 .jpeg" alt="Intern badges at PITEX 2026" loading="lazy">
+                    <img src="assets/internships/PITEX 4.jpeg" alt="An article in the PITEX newsletter" loading="lazy">
+                </div></details>
+            </div>
+        </article>
+        <article class="experience-card" id="pick-films-internship">
+            <div class="experience-copy">
+                <span class="experience-number">02 / Direction &amp; production</span>
+                <h3>PICK Films</h3>
+                <p class="experience-meta">Direction &amp; Production Intern · Mid-November · 3 days</p>
+                <p>On an advertising film set, I assisted the first and second assistant directors, helping coordinate departments, check in and look after cast members, and keep communication flowing. The experience gave me an inside view of direction and production in advertising.</p>
+            </div>
+            <div class="experience-media">
+                <div class="experience-gallery">
+                    <img src="assets/internships/PICK FILMS 1.jpeg" alt="Film crew working on the PICK Films set" loading="lazy">
+                    <img src="assets/internships/PICK FILMS 5.jpeg" alt="Camera crew behind the scenes at PICK Films" loading="lazy">
+                    <img src="assets/internships/PICKFILMS 2.jpeg" alt="Camera operator filming on set" loading="lazy">
+                </div>
+                <details class="more-photos"><summary>See more PICK Films photos</summary><div class="experience-gallery extra-gallery">
+                    <img src="assets/internships/PICK FILMS 3.jpeg" alt="PICK Films production sign" loading="lazy">
+                    <img src="assets/internships/PICK FILMS 4.jpeg" alt="Cinema camera on the PICK Films set" loading="lazy">
+                    <img src="assets/internships/PICK FILMS 6.jpeg" alt="Camera setup on the PICK Films set" loading="lazy">
+                    <img src="assets/internships/PICK FILMS 7.jpeg" alt="A scene seen on a production monitor" loading="lazy">
+                </div></details>
+            </div>
+        </article>
+    </div>
+</section>
+
 <!-- ABOUT -->
 <section id="about">
     <div class="about-sticky-wrap">
@@ -930,12 +1017,8 @@ footer { padding:80px 60px 40px; border-top:1px solid rgba(200,151,58,0.12); bac
         <div class="about-right-col">
             <div class="eyebrow reveal">About</div>
             <h2 class="sec-title reveal">There is a kind of person<br>who walks into a room<br>and immediately <em>reads it.</em></h2>
-            <p class="para reveal">I have always been that person. Not because I was taught to — but because <strong>attention is the most natural thing I do.</strong> I sense what hides beneath facades. I read emotions that people don't say out loud. And I match myself to the room not to blend in — but to <span class="bls">make something real happen.</span></p>
-            <p class="para reveal reveal-d1">I grew up between Amritsar and London — two cities, two cultures, two entirely different ways of moving through the world. That distance gave me two lenses: one that sees with precision, one that sees with warmth. <span class="wine">Both live in everything I create.</span></p>
-            <div class="pull-quote reveal reveal-d2"><p>A debate judge — someone whose job was to find weakness — told me I had the precision of a natural anchor and the instincts of a real journalist. I didn't celebrate. I got to work.</p></div>
-            <p class="para reveal">I'm a journalist interning at The Tribune, a cinematographer who has directed two complete works entirely solo, a photographer who shoots silence, a public speaker who has held stages, and a visual storyteller who believes every frame, every word, and every room has a story waiting to be told <strong>right.</strong></p>
-            <p class="para reveal reveal-d1">My thought process is simple — <strong>I don't give up and I don't take no for an answer.</strong> If there's a solution I find it. If there isn't — I create one. I believe in fighting for the truth even when I'm the only one fighting for it. I transform empathy into action. <span class="bls">I thrive in the space where craft meets urgency.</span></p>
-            <p class="para reveal reveal-d2">Amritsar is not just where I live — it is what I see through. <span class="wine">A city of extraordinary cultural and spiritual richness</span> that lives in every street, every voice, every evening light. It shows up in my photography, my journalism, my cinematography. Amritsar is in the texture of everything I make.</p>
+            <p class="para reveal">I am a journalist and visual storyteller drawn to the details that reveal a bigger story. Growing up between London and Amritsar gave me two perspectives: one shaped by distance, the other by belonging.</p>
+            <p class="para reveal">My work spans reporting, film, photography and public speaking. From a newsroom to a film set, I bring curiosity, empathy and a commitment to getting the story right.</p>
             <div class="about-stats reveal">
                 <div class="stat-box"><div class="stat-n" data-target="200+">0</div><div class="stat-l">Delegates Managed · Sacred Amritsar</div></div>
                 <div class="stat-box"><div class="stat-n" data-target="2">0</div><div class="stat-l">Original Works Directed, Produced & Edited Solo</div></div>
@@ -965,13 +1048,7 @@ footer { padding:80px 60px 40px; border-top:1px solid rgba(200,151,58,0.12); bac
         <div class="phil-hindi reveal">यत् भावो — तत् भवति</div>
         <div class="phil-divider reveal"></div>
         <div class="phil-english reveal">"You become what you believe"</div>
-        <p class="phil-body reveal">This is not a quote I carry — it is a compass I live by. Every frame I shoot, every word I write, every stage I stand on is built on this foundation: that belief precedes reality. That what you hold in your mind with enough conviction, you will eventually hold in your hands.</p>
-        <p class="phil-body reveal reveal-d1">I believe in fighting for the truth even when I'm the only one fighting for it. I believe that empathy without action is just observation. I believe that the most powerful stories are the ones told with both precision and heart — and that these are not opposites.</p>
-        <div class="phil-beliefs reveal reveal-d2">
-            <div class="phil-belief"><div class="phil-belief-num">01</div><div class="phil-belief-title">Truth is non-negotiable</div><p class="phil-belief-body">Fact-oriented. No-nonsense. I will fight for the truth even when I'm the only one in the room who still believes it matters.</p></div>
-            <div class="phil-belief"><div class="phil-belief-num">02</div><div class="phil-belief-title">Empathy becomes action</div><p class="phil-belief-body">I sense what lives beneath the surface — and I don't leave it there. I transform what I feel into something that moves, reaches, and changes.</p></div>
-            <div class="phil-belief"><div class="phil-belief-num">03</div><div class="phil-belief-title">There is always a way</div><p class="phil-belief-body">I don't give up. I don't take no for an answer when a solution exists. And when it doesn't — I find one. This is not stubbornness. It is commitment.</p></div>
-        </div>
+        <p class="phil-body reveal">Truth, empathy and persistence guide the stories I tell — in every frame, every word and every room.</p>
     </div>
 </section>
 
@@ -980,21 +1057,29 @@ footer { padding:80px 60px 40px; border-top:1px solid rgba(200,151,58,0.12); bac
     <div class="tl-header reveal">
         <div class="eyebrow" style="justify-content:center;">The Journey</div>
         <h2 class="sec-title" style="text-align:center;max-width:560px;margin:0 auto 16px;">Every chapter<br>that made me <em>this.</em></h2>
-        <p style="text-align:center;font-size:12px;letter-spacing:2px;color:var(--text-dim);text-transform:uppercase;">Scroll through each chapter · Click to expand</p>
+        <p style="text-align:center;font-size:12px;letter-spacing:2px;color:var(--text-dim);text-transform:uppercase;">A few moments that shaped my journey · Select a chapter to read more</p>
     </div>
-    <div class="tl-chapter" id="tlc1"><div class="tl-chapter-banner"></div><div class="tl-chapter-watermark">01</div><div class="tl-content"><div class="tl-chapter-label"><span class="tl-chapter-label-num">Chapter 01</span><div class="tl-chapter-label-divider"></div><span class="tl-chapter-label-year">Early Years</span></div><span class="tl-emoji">🇬🇧</span><div class="tl-title">London & The Art<br>of Attention</div><p class="tl-body">Four years in a city that taught me to see the world differently. Between two cultures I developed something that can't be taught — the instinct to pay attention when everyone else is performing.</p><button class="tl-expand-btn" onclick="toggleTL(this)">Read more</button><div class="tl-expand"><div class="tl-expand-inner">Growing up between London and Amritsar gave me two lenses. One that sees with the precision of distance. One that sees with the warmth of belonging. The years in London shaped how I read people, how I read rooms, how I read the spaces between what is said and what is meant. Both lenses live in everything I create today.</div></div></div><div class="tl-scroll-hint"><span>Next Chapter</span></div></div>
-    <div class="tl-chapter" id="tlc2"><div class="tl-chapter-banner"></div><div class="tl-chapter-watermark">02</div><div class="tl-content"><div class="tl-chapter-label"><span class="tl-chapter-label-num">Chapter 02</span><div class="tl-chapter-label-divider"></div><span class="tl-chapter-label-year">2022 — 2023</span></div><span class="tl-emoji">🎤</span><div class="tl-title">The Debate Stage</div><p class="tl-body">A judge whose job was to find weakness told me I had the precision of a natural anchor. I walked away with two first prizes in impromptu speech and an appreciation award from the Police Commissionerate of Amritsar.</p><button class="tl-expand-btn" onclick="toggleTL(this)">Read more</button><div class="tl-expand"><div class="tl-expand-inner">1st Prize — Prantiya Sanskriti Mahotsav. 2nd Prize — Uttar Shetr Sanskriti Mahotsav. Recognized by the Police Commissionerate of Amritsar for outstanding public speaking. Represented BBK DAV at GNDU Youth Festival 2024. The stage has never intimidated me. It has always felt like exactly where I am supposed to be.</div></div></div><div class="tl-scroll-hint"><span>Next Chapter</span></div></div>
-    <div class="tl-chapter" id="tlc3"><div class="tl-chapter-banner"></div><div class="tl-chapter-watermark">03</div><div class="tl-content"><div class="tl-chapter-label"><span class="tl-chapter-label-num">Chapter 03</span><div class="tl-chapter-label-divider"></div><span class="tl-chapter-label-year">2023 — 2024</span></div><span class="tl-emoji">📸</span><div class="tl-title">The First Frame</div><p class="tl-body">I picked up a camera and discovered I had been seeing in macro all along. Every shot an emotion. Every frame a decision. Beauty doesn't announce itself — it waits.</p><button class="tl-expand-btn" onclick="toggleTL(this)">Read more</button><div class="tl-expand"><div class="tl-expand-inner">My photography is 90% macro — the world in extreme close-up. A bee on a mustard flower at golden hour. The universe inside a human iris. A wet leaf on green grass. I don't hunt for beauty. I wait for it to reveal itself — and then I witness it. @clickswithgg on Instagram became the home for this work.</div></div></div><div class="tl-scroll-hint"><span>Next Chapter</span></div></div>
-    <div class="tl-chapter" id="tlc4"><div class="tl-chapter-banner"></div><div class="tl-chapter-watermark">04</div><div class="tl-content"><div class="tl-chapter-label"><span class="tl-chapter-label-num">Chapter 04</span><div class="tl-chapter-label-divider"></div><span class="tl-chapter-label-year">2026</span></div><span class="tl-emoji">🎬</span><div class="tl-title">Dhagar Dhun<br>& Antim Darpan</div><p class="tl-body">Two complete original works — one documentary film, one radio drama. Both directed, produced, scripted, and edited entirely by me. Solo. From first word to final cut.</p><button class="tl-expand-btn" onclick="toggleTL(this)">Read more</button><div class="tl-expand"><div class="tl-expand-inner">Dhagar Dhun — a 7-minute documentary portrait of an all-women film crew set against Jammu's Dogri culture. Every light placed by hand. Every line of dialogue written by me. Every cut intentional. Then Antim Darpan — a radio drama built on sound alone. Two different formats. One unwavering commitment to craft.</div></div></div><div class="tl-scroll-hint"><span>Next Chapter</span></div></div>
-    <div class="tl-chapter" id="tlc5"><div class="tl-chapter-banner"></div><div class="tl-chapter-watermark">05</div><div class="tl-content"><div class="tl-chapter-label"><span class="tl-chapter-label-num">Chapter 05</span><div class="tl-chapter-label-divider"></div><span class="tl-chapter-label-year">February 2026</span></div><span class="tl-emoji">🎪</span><div class="tl-title">Sacred Amritsar</div><p class="tl-body">Hundreds of delegates. An international cultural festival. Artists including Usha Uthup and Kailash Kher. I personally managed 13+ delegates — and by the final evening every one of them asked for me by name.</p><button class="tl-expand-btn" onclick="toggleTL(this)">Read more</button><div class="tl-expand"><div class="tl-expand-inner">Teamwork Arts. The Sacred Amritsar festival. 72 hours of logistics, hospitality, real-time crisis management, and deep human connection. Sacred Amritsar erased every doubt I had about my ability to give people a truly satisfactory experience. I thrive under pressure. This is what I do.</div></div></div><div class="tl-scroll-hint"><span>Next Chapter</span></div></div>
-    <div class="tl-chapter" id="tlc6"><div class="tl-chapter-banner"></div><div class="tl-chapter-watermark">06</div><div class="tl-content"><div class="tl-chapter-label"><span class="tl-chapter-label-num">Chapter 06</span><div class="tl-chapter-label-divider"></div><span class="tl-chapter-label-year">2025 — Present</span></div><span class="tl-emoji">🗞️</span><div class="tl-title">The Tribune</div><p class="tl-body">The newsroom. The real thing. Currently interning at one of India's most respected national newspapers — learning the discipline, ethics, and craft of journalism from the ground up every single day.</p><button class="tl-expand-btn" onclick="toggleTL(this)">Read more</button><div class="tl-expand"><div class="tl-expand-inner">Research. Drafting. Editorial coordination. Fact-checking. Story development. Publication. Every day in this newsroom is a masterclass in what journalism actually is — the real, demanding, essential craft of finding truth and putting it into words that matter. I am building the foundation of a career I intend to be remarkable.</div></div></div><div class="tl-scroll-hint"><span>Next Chapter</span></div></div>
-    <div class="tl-chapter" id="tlc7"><div class="tl-chapter-banner"></div><div class="tl-chapter-watermark">07</div><div class="tl-content"><div class="tl-chapter-label"><span class="tl-chapter-label-num">Chapter 07</span><div class="tl-chapter-label-divider"></div><span class="tl-chapter-label-year">The Horizon</span></div><span class="tl-emoji">🔮</span><div class="tl-title">What Comes Next</div><p class="tl-body">Filmmaker. Cinematographer. Visual storyteller. I am building something I believe in deeply — a body of work that lives at the intersection of culture, humanity, and truth. यत् भावो — तत् भवति.</p><button class="tl-expand-btn" onclick="toggleTL(this)">Read more</button><div class="tl-expand"><div class="tl-expand-inner">In five years I see a filmmaker who refused to be confined to one lane. A visual storyteller whose work crosses borders, languages, and cultures. The work is already underway. The vision is already clear. I am not waiting for permission. Watch this space.</div></div></div></div>
+    <div class="timeline-grid">
+    <div class="tl-chapter" id="tlc1"><div class="tl-chapter-banner"></div><div class="tl-chapter-watermark">01</div><div class="tl-content"><div class="tl-chapter-label"><span class="tl-chapter-label-num">Chapter 01</span><div class="tl-chapter-label-divider"></div><span class="tl-chapter-label-year">Early Years</span></div><span class="tl-emoji">🇬🇧</span><div class="tl-title">London & The Art<br>of Attention</div><p class="tl-body">Four years in a city that taught me to see the world differently. Between two cultures I developed something that can't be taught — the instinct to pay attention when everyone else is performing.</p><button class="tl-expand-btn" aria-expanded="false" onclick="toggleTL(this)">Read more</button><div class="tl-expand"><div class="tl-expand-inner">Growing up between London and Amritsar gave me two lenses. One that sees with the precision of distance. One that sees with the warmth of belonging. The years in London shaped how I read people, how I read rooms, how I read the spaces between what is said and what is meant. Both lenses live in everything I create today.</div></div></div><div class="tl-scroll-hint"><span>Next Chapter</span></div></div>
+    <div class="tl-chapter" id="tlc2"><div class="tl-chapter-banner"></div><div class="tl-chapter-watermark">02</div><div class="tl-content"><div class="tl-chapter-label"><span class="tl-chapter-label-num">Chapter 02</span><div class="tl-chapter-label-divider"></div><span class="tl-chapter-label-year">2022 — 2023</span></div><span class="tl-emoji">🎤</span><div class="tl-title">The Debate Stage</div><p class="tl-body">A judge whose job was to find weakness told me I had the precision of a natural anchor. I walked away with two first prizes in impromptu speech and an appreciation award from the Police Commissionerate of Amritsar.</p><button class="tl-expand-btn" aria-expanded="false" onclick="toggleTL(this)">Read more</button><div class="tl-expand"><div class="tl-expand-inner">1st Prize — Prantiya Sanskriti Mahotsav. 2nd Prize — Uttar Shetr Sanskriti Mahotsav. Recognized by the Police Commissionerate of Amritsar for outstanding public speaking. Represented BBK DAV at GNDU Youth Festival 2024. The stage has never intimidated me. It has always felt like exactly where I am supposed to be.</div></div></div><div class="tl-scroll-hint"><span>Next Chapter</span></div></div>
+    <div class="tl-chapter" id="tlc3"><div class="tl-chapter-banner"></div><div class="tl-chapter-watermark">03</div><div class="tl-content"><div class="tl-chapter-label"><span class="tl-chapter-label-num">Chapter 03</span><div class="tl-chapter-label-divider"></div><span class="tl-chapter-label-year">2023 — 2024</span></div><span class="tl-emoji">📸</span><div class="tl-title">The First Frame</div><p class="tl-body">I picked up a camera and discovered I had been seeing in macro all along. Every shot an emotion. Every frame a decision. Beauty doesn't announce itself — it waits.</p><button class="tl-expand-btn" aria-expanded="false" onclick="toggleTL(this)">Read more</button><div class="tl-expand"><div class="tl-expand-inner">My photography is 90% macro — the world in extreme close-up. A bee on a mustard flower at golden hour. The universe inside a human iris. A wet leaf on green grass. I don't hunt for beauty. I wait for it to reveal itself — and then I witness it. @clickswithgg on Instagram became the home for this work.</div></div></div><div class="tl-scroll-hint"><span>Next Chapter</span></div></div>
+    <div class="tl-chapter" id="tlc4"><div class="tl-chapter-banner"></div><div class="tl-chapter-watermark">04</div><div class="tl-content"><div class="tl-chapter-label"><span class="tl-chapter-label-num">Chapter 04</span><div class="tl-chapter-label-divider"></div><span class="tl-chapter-label-year">2026</span></div><span class="tl-emoji">🎬</span><div class="tl-title">Dhagar Dhun<br>& Antim Darpan</div><p class="tl-body">Two complete original works — one documentary film, one radio drama. Both directed, produced, scripted, and edited entirely by me. Solo. From first word to final cut.</p><button class="tl-expand-btn" aria-expanded="false" onclick="toggleTL(this)">Read more</button><div class="tl-expand"><div class="tl-expand-inner">Dhagar Dhun — a 7-minute documentary portrait of an all-women film crew set against Jammu's Dogri culture. Every light placed by hand. Every line of dialogue written by me. Every cut intentional. Then Antim Darpan — a radio drama built on sound alone. Two different formats. One unwavering commitment to craft.</div></div></div><div class="tl-scroll-hint"><span>Next Chapter</span></div></div>
+    <div class="tl-chapter" id="tlc5"><div class="tl-chapter-banner"></div><div class="tl-chapter-watermark">05</div><div class="tl-content"><div class="tl-chapter-label"><span class="tl-chapter-label-num">Chapter 05</span><div class="tl-chapter-label-divider"></div><span class="tl-chapter-label-year">February 2026</span></div><span class="tl-emoji">🎪</span><div class="tl-title">Sacred Amritsar</div><p class="tl-body">Hundreds of delegates. An international cultural festival. Artists including Usha Uthup and Kailash Kher. I personally managed 13+ delegates — and by the final evening every one of them asked for me by name.</p><button class="tl-expand-btn" aria-expanded="false" onclick="toggleTL(this)">Read more</button><div class="tl-expand"><div class="tl-expand-inner">Teamwork Arts. The Sacred Amritsar festival. 72 hours of logistics, hospitality, real-time crisis management, and deep human connection. Sacred Amritsar erased every doubt I had about my ability to give people a truly satisfactory experience. I thrive under pressure. This is what I do.</div></div></div><div class="tl-scroll-hint"><span>Next Chapter</span></div></div>
+    <div class="tl-chapter" id="tlc6"><div class="tl-chapter-banner"></div><div class="tl-chapter-watermark">06</div><div class="tl-content"><div class="tl-chapter-label"><span class="tl-chapter-label-num">Chapter 06</span><div class="tl-chapter-label-divider"></div><span class="tl-chapter-label-year">Internship ended in September 2026</span></div><span class="tl-emoji">🗞️</span><div class="tl-title">The Tribune</div><p class="tl-body">In The Tribune newsroom, I gained experience in the discipline, ethics and craft of journalism.</p><button class="tl-expand-btn" aria-expanded="false" onclick="toggleTL(this)">Read more</button><div class="tl-expand"><div class="tl-expand-inner">Research. Drafting. Editorial coordination. Fact-checking. Story development. Publication. The newsroom is a place to learn the demanding, essential craft of finding truth and putting it into words that matter. I am building the foundation of a career I intend to be remarkable.</div></div></div><div class="tl-scroll-hint"><span>Next Chapter</span></div></div>
+    <div class="tl-chapter" id="tlc7"><div class="tl-chapter-banner"></div><div class="tl-chapter-watermark">07</div><div class="tl-content"><div class="tl-chapter-label"><span class="tl-chapter-label-num">Chapter 07</span><div class="tl-chapter-label-divider"></div><span class="tl-chapter-label-year">The Horizon</span></div><span class="tl-emoji">🔮</span><div class="tl-title">What Comes Next</div><p class="tl-body">Filmmaker. Cinematographer. Visual storyteller. I am building something I believe in deeply — a body of work that lives at the intersection of culture, humanity, and truth. यत् भावो — तत् भवति.</p><button class="tl-expand-btn" aria-expanded="false" onclick="toggleTL(this)">Read more</button><div class="tl-expand"><div class="tl-expand-inner">In five years I see a filmmaker who refused to be confined to one lane. A visual storyteller whose work crosses borders, languages, and cultures. The work is already underway. The vision is already clear. I am not waiting for permission. Watch this space.</div></div></div></div>
+    </div>
 </section>
 
 <!-- PORTFOLIO -->
 <div id="portfolio" class="exp-wrap">
+    <div class="work-heading">
+        <div class="eyebrow">Selected work</div>
+        <h2 class="sec-title">Stories in <em>every form.</em></h2>
+        <p>Explore the work behind the words, images and films.</p>
+        <div class="work-links"><a href="#journalism-sec">Journalism ↗</a><a href="#films-sec">Films ↗</a><a href="#photography-sec">Photography ↗</a></div>
+    </div>
     <!-- 01 PHOTOGRAPHY -->
-    <div class="exp-section reveal">
+    <div class="exp-section reveal" id="photography-sec">
         <div class="exp-head" role="button" tabindex="0" aria-expanded="false" onclick="toggleExp(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleExp(this)}">
             <div class="exp-head-l"><span class="exp-num">01</span><span class="exp-icon">📸</span><div><div class="exp-title">Photography</div><div class="exp-sub">Through My Lens · Macro · Documentary · Color Grading</div></div></div>
             <div class="exp-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
@@ -1065,20 +1150,6 @@ footer { padding:80px 60px 40px; border-top:1px solid rgba(200,151,58,0.12); bac
         </div>
         <div class="exp-body">
             <div class="exp-inner">
-                <section class="internship-block" aria-label="PICK Films">
-                <div class="internship-kicker">Direction &amp; Production Intern · Mid-November · 3 days</div>
-                <h3 class="internship-title">PICK Films</h3>
-                <p class="internship-copy">On an advertising film set, I supported the first and second assistant directors with their day-to-day tasks: communicating across departments, checking in and looking after cast members, and helping keep information moving on set. Three days immersed in production gave me an inside view of direction and production in the advertising film industry.</p>
-                <div class="internship-gallery">
-                    <img src="assets/internships/PICK FILMS 1.jpeg" alt="Behind the scenes during the PICK Films internship — photo 1" loading="lazy">
-                    <img src="assets/internships/PICK FILMS 3.jpeg" alt="Behind the scenes during the PICK Films internship — photo 2" loading="lazy">
-                    <img src="assets/internships/PICK FILMS 4.jpeg" alt="Behind the scenes during the PICK Films internship — photo 3" loading="lazy">
-                    <img src="assets/internships/PICK FILMS 5.jpeg" alt="Behind the scenes during the PICK Films internship — photo 4" loading="lazy">
-                    <img src="assets/internships/PICK FILMS 6.jpeg" alt="Behind the scenes during the PICK Films internship — photo 5" loading="lazy">
-                    <img src="assets/internships/PICK FILMS 7.jpeg" alt="Behind the scenes during the PICK Films internship — photo 6" loading="lazy">
-                    <img src="assets/internships/PICKFILMS 2.jpeg" alt="Behind the scenes during the PICK Films internship — photo 7" loading="lazy">
-                </div>
-            </section>
                 <div class="section-opening-quote">"My films don't explain — they <em>immerse.</em> Rich in culture, raw in emotion, intentional down to the last cut."</div>
                 <div class="films-grid">
                     <div>
@@ -1108,29 +1179,16 @@ footer { padding:80px 60px 40px; border-top:1px solid rgba(200,151,58,0.12); bac
     </div>
 
     <!-- 03 JOURNALISM -->
-    <div class="exp-section reveal">
+    <div class="exp-section reveal" id="journalism-sec">
         <div class="exp-head" role="button" tabindex="0" aria-expanded="false" onclick="toggleExp(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleExp(this)}">
             <div class="exp-head-l"><span class="exp-num">03</span><span class="exp-icon">🗞️</span><div><div class="exp-title">Journalism</div><div class="exp-sub">The Tribune · Published Work · Blogs With GG · Tea With GG</div></div></div>
             <div class="exp-toggle"><svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
         </div>
         <div class="exp-body">
             <div class="exp-inner">
-            <section class="internship-block" aria-label="PITEX 2026">
-                <div class="internship-kicker">Journalism &amp; PR Intern · 3–7 December 2026 · Amritsar</div>
-                <h3 class="internship-title">PITEX 2026</h3>
-                <p class="internship-copy">During this five-day internship at PITEX, organised by PHDCCI, I visited exhibition pavilions, covered exhibitor stands and wrote reports for the official PITEX newsletter. With more than 520 exhibitor stands, the trade exhibition gave me the chance to connect with people across the events and media industries while bringing exhibitors’ stories to readers.</p>
-                <div class="internship-gallery">
-                    <img src="assets/internships/PITEX 3 .jpeg" alt="PITEX 2026 internship and newsletter — photo 1" loading="lazy">
-                    <img src="assets/internships/PITEX 4.jpeg" alt="PITEX 2026 internship and newsletter — photo 2" loading="lazy">
-                    <img src="assets/internships/PITEX 6 .jpeg" alt="PITEX 2026 internship and newsletter — photo 3" loading="lazy">
-                    <img src="assets/internships/PITEX.jpeg" alt="PITEX 2026 internship and newsletter — photo 4" loading="lazy">
-                    <img src="assets/internships/PITEX1.jpeg" alt="PITEX 2026 internship and newsletter — photo 5" loading="lazy">
-                    <img src="assets/internships/PITEX2.jpeg" alt="PITEX 2026 internship and newsletter — photo 6" loading="lazy">
-                </div>
-            </section>
                 <div class="section-opening-quote">"I was told I had the instincts of a natural anchor. I went home and <em>decided to take that seriously.</em>"</div>
                 <div class="exp-cards">
-                    <div class="exp-card"><div class="exp-org">The Tribune</div><div class="exp-role">Journalism Intern · Amritsar Branch</div><div class="exp-date">2025 — Present</div><p class="exp-desc">One of India's most respected national newsrooms. Research. Drafting. Editorial coordination. Fact-checking. Story development. Publication.</p><div class="exp-quote">"Every day in this newsroom teaches me something that no classroom could."</div></div>
+                    <div class="exp-card"><div class="exp-org">The Tribune</div><div class="exp-role">Journalism Intern · Amritsar Branch</div><div class="exp-date">Internship ended in September 2026</div><p class="exp-desc">One of India's most respected national newsrooms. Research. Drafting. Editorial coordination. Fact-checking. Story development. Publication.</p><div class="exp-quote">"Every day in this newsroom teaches me something that no classroom could."</div></div>
                 </div>
                 <div style="font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:16px;">Published Work · Bylines</div>
                 <div class="tribune-full">
@@ -1518,10 +1576,20 @@ function toggleExp(header){
     }
 }
 
+function openLinkedWork(){
+    const target=document.getElementById(location.hash.slice(1));
+    if (!target || !target.classList.contains('exp-section')) return;
+    const header=target.querySelector('.exp-head');
+    if (header && header.getAttribute('aria-expanded') !== 'true') toggleExp(header);
+}
+window.addEventListener('hashchange',openLinkedWork);
+openLinkedWork();
+
 /* ===== TIMELINE EXPAND ===== */
 function toggleTL(btn){
     const ex=btn.nextElementSibling;
     ex.classList.toggle('open');
+    btn.setAttribute('aria-expanded',String(ex.classList.contains('open')));
     btn.textContent=ex.classList.contains('open')?'Read less':'Read more';
 }
 
